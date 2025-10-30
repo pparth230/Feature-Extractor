@@ -1,0 +1,6 @@
+This snippet marks on the extraction feature converting raw data to information for the ML models.
+1. Extracting Text features includes splitting of the text, doing the length count of each word, segregating punctuation marks, and unique ratio of words to the total word count
+2. Extracting numerrical features runs the standard operations concerning probability and statistics.
+3. Extract time features formattting the date string, intially converted using pandas pd.datatime_obj, into a readable categorisation of day, hour, week.
+4. Encode category, important method for converting categories into binary columns, elimanating any false relationships affecting the model predictions
+5. Calculate_corelation, establishing the relations amongst the column features, how much the features move together.
